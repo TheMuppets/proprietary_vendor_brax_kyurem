@@ -39,8 +39,6 @@ PRODUCT_COPY_FILES += \
     vendor/brax/kyurem/proprietary/vendor/etc/AudioLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/AudioLog_dynamic.xml \
     vendor/brax/kyurem/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/brax/kyurem/proprietary/vendor/etc/VideoLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/VideoLog_dynamic.xml \
-    vendor/brax/kyurem/proprietary/vendor/etc/apdb/APDB_MT6835___W2421:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6835___W2421 \
-    vendor/brax/kyurem/proprietary/vendor/etc/apdb/APDB_MT6835___W2421_ENUM:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6835___W2421_ENUM \
     vendor/brax/kyurem/proprietary/vendor/etc/armnn_app.config:$(TARGET_COPY_OUT_VENDOR)/etc/armnn_app.config \
     vendor/brax/kyurem/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
     vendor/brax/kyurem/proprietary/vendor/etc/audio_em.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_em.xml \
