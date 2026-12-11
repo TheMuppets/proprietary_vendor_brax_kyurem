@@ -1001,6 +1001,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.videotelephony@1.0 \
     EuiccGoogle \
     ImsService \
+    LPPeService \
     MtkGbaService \
     MtkTelephonyAssist \
     mediatek-ims-base \
